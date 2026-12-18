@@ -225,3 +225,6 @@ __marimo__/
 # Local raw inputs and macOS metadata
 /data/
 .DS_Store
+
+# Generated files may contain residual personal data
+/masked_data/
